@@ -1,0 +1,47 @@
+ header{
+background-color: aqua;   
+ width: 120%;
+ padding: 10px 200px;
+  display: flex;    
+  position:fixed;
+ }
+
+ .F{
+    text-decoration: none;
+    color: blue;
+    font-size: 1.8em;
+    font-weight:700;   
+    padding-left: 500   x; 
+}
+.Y{
+   text-decoration: none;
+    color: rgb(197, 33, 88);
+    font-size: 1.1em;
+    font-weight:500;
+    padding-left: 700px; 
+} 
+
+.YY{
+   text-decoration: none;
+    color: rgb(197, 33, 110);
+    font-size: 1.1em;
+    font-weight:500;   
+    padding-left: 30px; 
+
+} 
+
+section{
+    padding: 100px;200PX;
+}
+     .A{
+        background-color:#CCCCFF;
+            width: 100%;
+    min-height: 90vh;
+}
+.B{
+    background-color: white;
+}
+.C
+{align-items: center;
+         background-color:#CCCCFF;
+}
